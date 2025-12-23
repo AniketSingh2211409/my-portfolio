@@ -1,23 +1,20 @@
-import "./App.css";
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import Skills from "./components/Skills";
+import Projects from "./components/Projects";
+import About from "./components/About";
+import Contact from "./components/Contact";
 
 function App() {
   return (
-    <div className="app">
-      <section className="hero">
-        <h1>Aniket Singh</h1>
-        <h2>Web Developer | B.Tech CS Student</h2>
-        <p>
-          Building fast, modern, and responsive web applications with strong
-          foundations in C++, Data Structures & Algorithms, and Frontend
-          Development.
-        </p>
-
-        <div className="buttons">
-          <a href="#projects" className="btn primary">View Projects</a>
-          <a href="#contact" className="btn secondary">Contact Me</a>
-        </div>
-      </section>
-    </div>
+    <>
+      <Navbar />
+      <Hero />
+      <Skills />
+      <Projects />
+      <About />
+      <Contact />
+    </>
   );
 }
 

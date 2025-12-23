@@ -1,0 +1,17 @@
+.about {
+  padding: 100px 15%;
+  background: #0b0b0b;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 46px;
+  color: #00f5d4;
+  margin-bottom: 30px;
+}
+
+.about p {
+  color: #ccc;
+  font-size: 18px;
+  line-height: 1.8;
+}

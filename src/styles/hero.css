@@ -1,0 +1,120 @@
+.hero {
+  min-height: calc(100vh - 80px);
+  background: radial-gradient(circle at top, #0f2027, #000);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 120px 10% 80px;
+  gap: 60px;
+  overflow: hidden;
+}
+
+/* LEFT */
+.hero-left {
+  max-width: 600px;
+}
+
+.hero-left h1 {
+  font-size: 56px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.hero-left h1 span {
+  color: #00f5d4;
+}
+
+.hero-left h2 {
+  font-size: 24px;
+  color: #cfcfcf;
+  margin-bottom: 22px;
+}
+
+.hero-left p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #b5b5b5;
+  margin-bottom: 40px;
+}
+
+/* BUTTONS */
+.hero-buttons {
+  display: flex;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 14px 32px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn.primary {
+  background: #00f5d4;
+  color: #000;
+}
+
+.btn.secondary {
+  border: 2px solid #00f5d4;
+  color: #00f5d4;
+}
+
+.btn.outline {
+  border: 2px solid #ffffff;
+  color: #ffffff;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+}
+
+/* RIGHT SIDE – GLOW CIRCLE */
+.hero-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-circle {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00f5d4, #0077ff);
+  box-shadow: 0 0 80px rgba(0, 245, 212, 0.5);
+  animation: float 6s ease-in-out infinite;
+  opacity: 0.9;
+}
+
+/* FLOAT ANIMATION */
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 100px 6% 60px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-right {
+    margin-top: 40px;
+  }
+}
